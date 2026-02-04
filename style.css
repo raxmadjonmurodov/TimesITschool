@@ -1,0 +1,490 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: "Montserrat", sans-serif;
+}
+
+.logo-part p {
+    font-family: "Montserrat", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 35px;
+    font-style: bold;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 5px 50px;
+
+}
+
+.logo-part img {
+    border-radius: 50%;
+    width: 110px;
+    height: 110px;
+}
+
+.logo-part {
+    display: flex;
+    gap: 20px;
+    align-items: center;
+}
+
+.logo-part span {
+    font-weight: bold;
+    font-size: 28px;
+}
+
+nav a {
+    text-decoration: none;
+    color: black;
+    border-radius: 5px;
+    height: 25px;
+    padding: 5px;
+    transition: 0.5s ease;
+}
+
+nav a:hover {
+    color: white;
+    background-color: navy;
+    padding: 5px;
+    transition: 0.5s ease;
+}
+
+.lang img {
+    width: 20px;
+}
+
+.lang p {
+    font-family: "Montserrat", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 35px;
+    font-style: bold;
+}
+
+nav {
+    font-size: 20px;
+    font-family: "Montserrat", sans-serif;
+    display: flex;
+    gap: 40px;
+}
+
+.photo {
+    background-image: url(https://times-school.uz/img/banner.jpg);
+    background-size: cover;
+    height: 900px;
+    width: 1905px;
+}
+
+.photo h1 {
+    color: white;
+    font-family: "Montserrat", sans-serif;
+    font-size: 4rem;
+    padding-top: 250px;
+    text-shadow: 4px 4px 10px black;
+}
+
+.lang-en {
+    color: black;
+    background-color: white;
+    border-radius: 3px;
+    transition: 1s ease;
+    padding: 3px;
+}
+
+.lang-en:hover {
+    color: white;
+    background-color: navy;
+    border-radius: 3px;
+    transition: 1s ease;
+    padding: 3px;
+}
+
+.lang-ru {
+    color: black;
+    background-color: white;
+    border-radius: 3px;
+    transition: 1s ease;
+    padding: 3px;
+}
+
+.lang-ru:hover {
+    color: white;
+    background-color: navy;
+    border-radius: 3px;
+    transition: 1s ease;
+    padding: 3px;
+}
+
+.para {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    font-weight: bold;
+}
+
+.para button {
+    font-family: "Montserrat", sans-serif;
+    color: white;
+    background-color: navy;
+    text-decoration: none;
+    font-style: bold;
+    border-radius: 15px;
+    height: 50px;
+    font-size: 25px;
+    width: 500px;
+    border: 2px solid navy;
+}
+
+.logotips p {
+    color: white;
+    margin-left: 1500px;
+    margin-top: 75px;
+    font-size: 20px;
+    text-shadow: 4px 4px 10px black;
+}
+
+.facebook {
+    background-color: navy;
+    display: flex;
+    width: 450px;
+    height: 90px;
+    justify-content: space-around;
+    align-items: center;
+    border-radius: 50px;
+    gap: 20px;
+}
+
+.facebook div {
+    border: 2px solid white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 50%;
+    padding: 5px;
+    transition: 0.3s ease;
+}
+
+.facebook div:hover {
+    transition: 0.3s ease;
+    border-radius: 10px;
+    background-color: navy;
+}
+
+.instagram {
+    display: flex;
+    justify-content: end;
+    margin-right: 50px;
+}
+
+.main-text h1 {
+    text-align: center;
+    color: navy;
+    text-shadow: 0px 0px 0px;
+    font-size: 30px;
+}
+
+.about img {
+    align-items: center;
+    display: flex;
+    width: 900px;
+    margin-left: 20px;
+    border-radius: 10px;
+}
+
+.about {
+    display: flex;
+    gap: 10px;
+}
+
+.about p {
+    font-size: 20px;
+    line-height: 2em;
+    letter-spacing: 2px;
+}
+
+.about div {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.option-part h1 {
+    color: navy;
+    text-align: center;
+    font-size: 32px;
+    padding: 100px;
+}
+
+.card h6 {
+    font-size: 20px;
+}
+
+.card {
+    border: 2px solid navy;
+    border-radius: 10px;
+    width: 500px;
+    height: 250px;
+    text-align: center;
+    margin: 10px;
+}
+
+.line {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.Us h1 {
+    font-family: none;
+    text-align: center;
+    color: navy;
+    font-size: 38px;
+}
+
+.c-card {
+    width: 500px;
+    height: 250px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: rgba();
+}
+
+.c-card-1 {
+    background-image: url(https://times-school.uz/img/s1.jpg);
+    border-radius: 15px;
+}
+
+.c-card-2 {
+    background-image: url(https://times-school.uz/img/s2.jpg);
+    border-radius: 15px;
+}
+
+.c-card-3 {
+    background-image: url(https://times-school.uz/img/s3.jpg);
+    border-radius: 15px;
+}
+
+.c-card-4 {
+    background-image: url(https://times-school.uz/img/s4.jpg);
+    border-radius: 15px;
+}
+
+.c-card-5 {
+    background-image: url(https://times-school.uz/img/s5.jpg);
+    border-radius: 15px;
+}
+
+.c-card-6 {
+    background-image: url(https://times-school.uz/img/s6.jpg);
+    border-radius: 15px;
+}
+
+.c-line h3 {
+    font-family: none;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    height: 100%;
+    width: 100%;
+    background-color: rgba(0, 0, 0, 0.5);
+    border-radius: 15px;
+    font-size: 40px;
+}
+
+.c-line {
+    display: flex;
+    justify-content: space-around;
+}
+
+.courses-section h1 {
+    text-align: center;
+    color: navy;
+}
+
+.courses-section button {
+    width: 400px;
+    height: 65px;
+    text-align: center;
+    background-color: navy;
+    border: 1px solid navy;
+    border-radius: 10px;
+    color: white;
+    font-family: none;
+    font-size: 25px;
+}
+
+.c-btn {
+    text-align: center;
+}
+
+.Team-h1 h1 {
+    font-family: "Montserrat", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 35px;
+    font-style: bold;
+    font-size: 32px;
+    color: navy;
+    text-align: center;
+}
+
+.Team-p p {
+    font-family: none;
+    text-align: center;
+    font-size: 30px;
+}
+
+.TEAM-Banner img {
+    height: 516px;
+}
+
+.TEAM-Banner {
+    display: flex;
+    gap: 100px;
+    align-items: center;
+    justify-content: center;
+    border: 2px solid navy;
+    max-width: fit-content;
+    margin: 0 auto;
+    padding: 50px;
+    border-radius: 15px;
+}
+
+.Team-banner-p {
+    color: white;
+    background-color: red;
+    padding: 10px;
+    width: 200px;
+    height: 30px;
+    font-size: 30px;
+    font-family: none;
+    margin-top: 30px;
+}
+
+.TEAM-Banner h1 {
+    font-family: "Montserrat", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 35px;
+    font-style: bold;
+    font-size: 40px;
+    color: black;
+}
+
+.name {
+    color: navy;
+    text-align: center;
+}
+
+.IELTS {
+    background-color: navy;
+    display: flex;
+    color: white;
+    border-radius: 20px;
+    justify-content: space-around;
+    align-items: center;
+    padding: 40px;
+    border: 2px solid navy;
+    max-width: fit-content;
+    margin: auto;
+}
+
+.ABDULLOH {
+    display: flex;
+    gap: 30px;
+    font-size: 50px;
+}
+
+.ABDULLOH img {
+    height: 500px;
+    width: 350px;
+}
+
+.names h5,
+.names p {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 40px;
+}
+
+.IELTS p {
+    font-size: 50px;
+}
+
+.listening p {
+    padding-left: 300px;
+}
+
+.Adress h1 {
+    text-align: center;
+    color: navy;
+    margin-top: 10%;
+}
+
+.maps-carta {
+    display: flex;
+}
+
+.maps {
+    display: flex;
+    justify-content: space-around;
+    line-height: 60px;
+}
+
+.de {
+    font-size: 20px;
+    color: navy;
+    font-weight: bold;
+}
+
+.adress h1 {
+    text-align: center;
+    color: navy;
+}
+
+.maps-text h1 {
+    color: navy;
+}
+
+.maps-text {
+    text-align: center;
+}
+
+.landmark {
+    display: inline-block;
+    text-align: center;
+    background-color: navy;
+    color: aliceblue;
+    writing-mode: vertical-lr;
+    font-size: 35px;
+    margin-left: 0;
+    margin-right: 0;
+    font-weight: bold;
+}
+
+footer {
+    color: white;
+    background-color: navy;
+    font-family:none;
+    display:flex;
+    justify-content: space-around;
+    padding: 50px 0;
+}
+
+.footer-courses p {
+    font-family: none;
+    font-size: 16px;
+}
+
+.footer-courses h1 {
+    font-size: 40px;
+}
+
+.footer-contacts img{
+    margin-top: 10px ;
+}
